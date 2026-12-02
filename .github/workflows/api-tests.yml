@@ -1,7 +1,12 @@
 name: API Tests
 
 on:
-  workflow_dispatch: {}     # manual trigger from Actions tab
+  workflow_dispatch:
+    inputs:
+      collection:
+        description: 'Collection to run (all, pulse, teams, attendance, people, jump, honor, okr, security, assets)'
+        required: false
+        default: 'all'
 
 permissions:
   contents: write           # needed to push reports to gh-pages branch
@@ -36,12 +41,23 @@ jobs:
           echo "TOMORROW_ISO=$(date -d '+1 day' +%Y-%m-%dT00:00:00.000Z)" >> $GITHUB_ENV
           echo "DAY_AFTER_ISO=$(date -d '+2 days' +%Y-%m-%dT00:00:00.000Z)" >> $GITHUB_ENV
           echo "LAST_MONTH_START=$(date -d "$(date +%Y-%m-01) -1 month" +%Y-%m-%d)" >> $GITHUB_ENV
+          COLLECTION="${{ github.event.inputs.collection }}"
+          case "$COLLECTION" in
+            pulse)      echo "COLLECTION_FILE=collections/modules/10-pulse.postman_collection.json" >> $GITHUB_ENV ;;
+            teams)      echo "COLLECTION_FILE=collections/modules/05-teams.postman_collection.json" >> $GITHUB_ENV ;;
+            attendance) echo "COLLECTION_FILE=collections/modules/04-attendance.postman_collection.json" >> $GITHUB_ENV ;;
+            people)     echo "COLLECTION_FILE=collections/modules/06-people.postman_collection.json" >> $GITHUB_ENV ;;
+            jump)       echo "COLLECTION_FILE=collections/modules/07-jump.postman_collection.json" >> $GITHUB_ENV ;;
+            honor)      echo "COLLECTION_FILE=collections/modules/08-honor.postman_collection.json" >> $GITHUB_ENV ;;
+            okr)        echo "COLLECTION_FILE=collections/modules/09-okr.postman_collection.json" >> $GITHUB_ENV ;;
+            *)          echo "COLLECTION_FILE=collections/vyaguta-api.postman_collection.json" >> $GITHUB_ENV ;;
+          esac
 
       - name: Run Newman tests (API collection)
         id: newman-api
         continue-on-error: true
         run: |
-          npx newman run collections/vyaguta-api.postman_collection.json \
+          npx newman run "$COLLECTION_FILE" \
             -e environments/vyaguta.postman_environment.json \
             --env-var "authToken=$VYAGUTA_TOKEN" \
             --env-var "restrictedToken=$VYAGUTA_RESTRICTED_TOKEN" \
@@ -192,12 +208,23 @@ jobs:
           echo "TOMORROW_ISO=$(date -d '+1 day' +%Y-%m-%dT00:00:00.000Z)" >> $GITHUB_ENV
           echo "DAY_AFTER_ISO=$(date -d '+2 days' +%Y-%m-%dT00:00:00.000Z)" >> $GITHUB_ENV
           echo "LAST_MONTH_START=$(date -d "$(date +%Y-%m-01) -1 month" +%Y-%m-%d)" >> $GITHUB_ENV
+          COLLECTION="${{ github.event.inputs.collection }}"
+          case "$COLLECTION" in
+            pulse)      echo "COLLECTION_FILE=collections/modules/10-pulse.postman_collection.json" >> $GITHUB_ENV ;;
+            teams)      echo "COLLECTION_FILE=collections/modules/05-teams.postman_collection.json" >> $GITHUB_ENV ;;
+            attendance) echo "COLLECTION_FILE=collections/modules/04-attendance.postman_collection.json" >> $GITHUB_ENV ;;
+            people)     echo "COLLECTION_FILE=collections/modules/06-people.postman_collection.json" >> $GITHUB_ENV ;;
+            jump)       echo "COLLECTION_FILE=collections/modules/07-jump.postman_collection.json" >> $GITHUB_ENV ;;
+            honor)      echo "COLLECTION_FILE=collections/modules/08-honor.postman_collection.json" >> $GITHUB_ENV ;;
+            okr)        echo "COLLECTION_FILE=collections/modules/09-okr.postman_collection.json" >> $GITHUB_ENV ;;
+            *)          echo "COLLECTION_FILE=collections/vyaguta-api.postman_collection.json" >> $GITHUB_ENV ;;
+          esac
 
       - name: Run Newman tests — QA API collection
         id: newman-qa-api
         continue-on-error: true
         run: |
-          npx newman run collections/vyaguta-api.postman_collection.json \
+          npx newman run "$COLLECTION_FILE" \
             -e environments/vyaguta-qa.postman_environment.json \
             --env-var "authToken=$VYAGUTA_QA_TOKEN" \
             --env-var "restrictedToken=$VYAGUTA_QA_RESTRICTED_TOKEN" \
