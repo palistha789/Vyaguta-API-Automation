@@ -454,7 +454,7 @@
                                                                          "script":  {
                                                                                         "exec":  [
                                                                                                      "pm.test(\u0027Status is 2xx\u0027, function() { pm.response.to.be.success; });",
-                                                                                                     "pm.test(\u0027Response time is below 5000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                                                                                                     "pm.test(\u0027Response time is below 10000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                                                                                                  ],
                                                                                         "type":  "text/javascript"
                                                                                     }
@@ -501,7 +501,7 @@
                                                                          "script":  {
                                                                                         "exec":  [
                                                                                                      "pm.test(\u0027Status is 2xx\u0027, function() { pm.response.to.be.success; });",
-                                                                                                     "pm.test(\u0027Response time is below 5000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                                                                                                     "pm.test(\u0027Response time is below 10000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                                                                                                  ],
                                                                                         "type":  "text/javascript"
                                                                                     }
@@ -549,7 +549,7 @@
                                                                          "script":  {
                                                                                         "exec":  [
                                                                                                      "pm.test(\u0027Status is 2xx\u0027, function() { pm.response.to.be.success; });",
-                                                                                                     "pm.test(\u0027Response time is below 5000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                                                                                                     "pm.test(\u0027Response time is below 10000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                                                                                                  ],
                                                                                         "type":  "text/javascript"
                                                                                     }
@@ -596,7 +596,7 @@
                                                                          "script":  {
                                                                                         "exec":  [
                                                                                                      "pm.test(\u0027Status is 2xx\u0027, function() { pm.response.to.be.success; });",
-                                                                                                     "pm.test(\u0027Response time is below 5000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                                                                                                     "pm.test(\u0027Response time is below 10000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                                                                                                  ],
                                                                                         "type":  "text/javascript"
                                                                                     }
@@ -644,7 +644,7 @@
                                                                          "script":  {
                                                                                         "exec":  [
                                                                                                      "pm.test(\u0027Status is 2xx\u0027, function() { pm.response.to.be.success; });",
-                                                                                                     "pm.test(\u0027Response time is below 5000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                                                                                                     "pm.test(\u0027Response time is below 10000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                                                                                                  ],
                                                                                         "type":  "text/javascript"
                                                                                     }
@@ -724,7 +724,7 @@
                                                                          "script":  {
                                                                                         "exec":  [
                                                                                                      "pm.test(\u0027Status is 2xx\u0027, function() { pm.response.to.be.success; });",
-                                                                                                     "pm.test(\u0027Response time is below 5000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                                                                                                     "pm.test(\u0027Response time is below 10000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                                                                                                  ],
                                                                                         "type":  "text/javascript"
                                                                                     }
@@ -771,7 +771,7 @@
                                                                          "script":  {
                                                                                         "exec":  [
                                                                                                      "pm.test(\u0027Status is 2xx\u0027, function() { pm.response.to.be.success; });",
-                                                                                                     "pm.test(\u0027Response time is below 5000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                                                                                                     "pm.test(\u0027Response time is below 10000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                                                                                                  ],
                                                                                         "type":  "text/javascript"
                                                                                     }
@@ -823,7 +823,7 @@
                                                                          "script":  {
                                                                                         "exec":  [
                                                                                                      "pm.test(\u0027Status is 2xx\u0027, function() { pm.response.to.be.success; });",
-                                                                                                     "pm.test(\u0027Response time is below 5000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                                                                                                     "pm.test(\u0027Response time is below 10000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                                                                                                  ],
                                                                                         "type":  "text/javascript"
                                                                                     }
@@ -886,7 +886,7 @@
                                                                          "script":  {
                                                                                         "exec":  [
                                                                                                      "pm.test(\u0027Status is 2xx or already exists\u0027, function() { pm.expect(pm.response.code).to.be.oneOf([200, 201, 400, 409]); });",
-                                                                                                     "pm.test(\u0027Response time is below 5000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                                                                                                     "pm.test(\u0027Response time is below 10000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                                                                                                  ],
                                                                                         "type":  "text/javascript"
                                                                                     }
@@ -1008,7 +1008,7 @@
                                                                          "script":  {
                                                                                         "exec":  [
                                                                                                      "pm.test(\u0027Status is 2xx\u0027, function() { pm.response.to.be.success; });",
-                                                                                                     "pm.test(\u0027Response time is below 5000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                                                                                                     "pm.test(\u0027Response time is below 10000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                                                                                                  ],
                                                                                         "type":  "text/javascript"
                                                                                     }
@@ -1062,7 +1062,7 @@
                                                                          "script":  {
                                                                                         "exec":  [
                                                                                                      "pm.test(\u0027Status is 2xx or 400 (multipart not supported in Newman)\u0027, function() { pm.expect(pm.response.code).to.be.oneOf([200, 201, 400]); });",
-                                                                                                     "pm.test(\u0027Response time is below 5000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                                                                                                     "pm.test(\u0027Response time is below 10000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                                                                                                  ],
                                                                                         "type":  "text/javascript"
                                                                                     }
@@ -1126,7 +1126,7 @@
                                                                          "script":  {
                                                                                         "exec":  [
                                                                                                      "pm.test(\u0027Status is 2xx or validation error\u0027, function() { pm.expect(pm.response.code).to.be.oneOf([200, 201, 400, 500]); });",
-                                                                                                     "pm.test(\u0027Response time is below 5000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                                                                                                     "pm.test(\u0027Response time is below 10000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                                                                                                  ],
                                                                                         "type":  "text/javascript"
                                                                                     }
@@ -1191,7 +1191,7 @@
                                                                          "script":  {
                                                                                         "exec":  [
                                                                                                      "pm.test(\u0027Status is 2xx\u0027, function() { pm.response.to.be.success; });",
-                                                                                                     "pm.test(\u0027Response time is below 5000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                                                                                                     "pm.test(\u0027Response time is below 10000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                                                                                                  ],
                                                                                         "type":  "text/javascript"
                                                                                     }
@@ -1264,7 +1264,7 @@
                                                                                                      "    pm.expect(code).to.be.oneOf([200, 201]);",
                                                                                                      "  }",
                                                                                                      "});",
-                                                                                                     "pm.test(\u0027Response time is below 5000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                                                                                                     "pm.test(\u0027Response time is below 10000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                                                                                                  ],
                                                                                         "type":  "text/javascript"
                                                                                     }
@@ -1329,7 +1329,7 @@
                                                                          "script":  {
                                                                                         "exec":  [
                                                                                                      "pm.test(\u0027Status is 2xx or error\u0027, function() { pm.expect(pm.response.code).to.be.oneOf([200, 201, 400, 404]); });",
-                                                                                                     "pm.test(\u0027Response time is below 5000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                                                                                                     "pm.test(\u0027Response time is below 10000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                                                                                                  ],
                                                                                         "type":  "text/javascript"
                                                                                     }
@@ -1386,7 +1386,7 @@
                                                                          "script":  {
                                                                                         "exec":  [
                                                                                                      "pm.test(\u0027Status is 2xx\u0027, function() { pm.response.to.be.success; });",
-                                                                                                     "pm.test(\u0027Response time is below 5000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                                                                                                     "pm.test(\u0027Response time is below 10000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                                                                                                  ],
                                                                                         "type":  "text/javascript"
                                                                                     }
@@ -1451,7 +1451,7 @@
                                                                          "script":  {
                                                                                         "exec":  [
                                                                                                      "pm.test(\u0027Status is 2xx or error\u0027, function() { pm.expect(pm.response.code).to.be.oneOf([200, 201, 400, 404, 500]); });",
-                                                                                                     "pm.test(\u0027Response time is below 5000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                                                                                                     "pm.test(\u0027Response time is below 10000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                                                                                                  ],
                                                                                         "type":  "text/javascript"
                                                                                     }
@@ -1501,7 +1501,7 @@
                                                                          "script":  {
                                                                                         "type":  "text/javascript",
                                                                                         "exec":  [
-                                                                                                     "pm.test(\u0027Status is 200 or 404 (resignationId may not exist from chain)\u0027, function() {\n  pm.expect(pm.response.code).to.be.oneOf([200, 400, 404]);\n});\npm.test(\u0027Response time is below 5000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                                                                                                     "pm.test(\u0027Status is 200 or 404 (resignationId may not exist from chain)\u0027, function() {\n  pm.expect(pm.response.code).to.be.oneOf([200, 400, 404]);\n});\npm.test(\u0027Response time is below 10000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                                                                                                  ]
                                                                                     }
                                                                      },

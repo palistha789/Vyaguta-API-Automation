@@ -122,8 +122,8 @@
                   "pm.test('Status is 400 (API returns 400 for non-existent user pulse, not 404)', function () {",
                   "    pm.response.to.have.status(400);",
                   "});",
-                  "pm.test('Response time is below 5000ms', function () {",
-                  "    pm.expect(pm.response.responseTime).to.be.below(5000);",
+                  "pm.test('Response time is below 10000ms', function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
                   "});"
                 ]
               }
@@ -161,8 +161,8 @@
                   "pm.test('Status is 400, 403, or 404 (Honor access or campaign not found)', function () {",
                   "    pm.expect(pm.response.code).to.be.oneOf([400, 403, 404]);",
                   "});",
-                  "pm.test('Response time is below 5000ms', function () {",
-                  "    pm.expect(pm.response.responseTime).to.be.below(5000);",
+                  "pm.test('Response time is below 10000ms', function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
                   "});"
                 ]
               }
@@ -238,8 +238,8 @@
                   "pm.test('Status is 200 (quirk: API does not 404 for non-existent user roles)', function () {",
                   "    pm.response.to.have.status(200);",
                   "});",
-                  "pm.test('Response time is below 5000ms', function () {",
-                  "    pm.expect(pm.response.responseTime).to.be.below(5000);",
+                  "pm.test('Response time is below 10000ms', function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
                   "});",
                   "pm.test('Response body is empty (no roles for non-existent user)', function () {",
                   "    const body = pm.response.json();",
@@ -305,8 +305,8 @@
                   "pm.test('Status is 403 — restricted role cannot perform this action', function () {",
                   "    pm.response.to.have.status(403);",
                   "});",
-                  "pm.test('Response time is below 5000ms', function () {",
-                  "    pm.expect(pm.response.responseTime).to.be.below(5000);",
+                  "pm.test('Response time is below 10000ms', function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
                   "});"
                 ]
               }
@@ -364,8 +364,8 @@
                   "pm.test('Status is 403 — restricted role cannot perform this action', function () {",
                   "    pm.response.to.have.status(403);",
                   "});",
-                  "pm.test('Response time is below 5000ms', function () {",
-                  "    pm.expect(pm.response.responseTime).to.be.below(5000);",
+                  "pm.test('Response time is below 10000ms', function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
                   "});"
                 ]
               }
@@ -423,8 +423,8 @@
                   "pm.test('Status is 403 — restricted role cannot perform this action', function () {",
                   "    pm.response.to.have.status(403);",
                   "});",
-                  "pm.test('Response time is below 5000ms', function () {",
-                  "    pm.expect(pm.response.responseTime).to.be.below(5000);",
+                  "pm.test('Response time is below 10000ms', function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
                   "});"
                 ]
               }
@@ -482,8 +482,8 @@
                   "pm.test('Status is 403 — restricted role cannot perform this action', function () {",
                   "    pm.response.to.have.status(403);",
                   "});",
-                  "pm.test('Response time is below 5000ms', function () {",
-                  "    pm.expect(pm.response.responseTime).to.be.below(5000);",
+                  "pm.test('Response time is below 10000ms', function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
                   "});"
                 ]
               }

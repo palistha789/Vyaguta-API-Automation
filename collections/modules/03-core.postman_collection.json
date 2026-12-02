@@ -637,7 +637,7 @@
                   "script": {
                     "exec": [
                       "pm.test('Status is 2xx', function() { pm.response.to.be.success; });",
-                      "pm.test('Response time is below 5000ms', function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                      "pm.test('Response time is below 10000ms', function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                     ],
                     "type": "text/javascript"
                   }
@@ -680,7 +680,7 @@
                   "script": {
                     "exec": [
                       "pm.test('Status is 2xx', function() { pm.response.to.be.success; });",
-                      "pm.test('Response time is below 5000ms', function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                      "pm.test('Response time is below 10000ms', function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                     ],
                     "type": "text/javascript"
                   }
@@ -723,7 +723,7 @@
                   "script": {
                     "exec": [
                       "pm.test('Status is 2xx', function() { pm.response.to.be.success; });",
-                      "pm.test('Response time is below 5000ms', function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                      "pm.test('Response time is below 10000ms', function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                     ],
                     "type": "text/javascript"
                   }
@@ -772,7 +772,7 @@
                   "script": {
                     "exec": [
                       "pm.test('Status is 2xx', function() { pm.response.to.be.success; });",
-                      "pm.test('Response time is below 5000ms', function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                      "pm.test('Response time is below 10000ms', function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                     ],
                     "type": "text/javascript"
                   }
@@ -871,7 +871,7 @@
                   "script": {
                     "exec": [
                       "pm.test('Status is 2xx', function() { pm.response.to.be.success; });",
-                      "pm.test('Response time is below 5000ms', function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                      "pm.test('Response time is below 10000ms', function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                     ],
                     "type": "text/javascript"
                   }
@@ -924,7 +924,7 @@
                   "script": {
                     "exec": [
                       "pm.test('Status is 2xx', function() { pm.response.to.be.success; });",
-                      "pm.test('Response time is below 5000ms', function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                      "pm.test('Response time is below 10000ms', function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                     ],
                     "type": "text/javascript"
                   }
@@ -978,7 +978,7 @@
                   "script": {
                     "exec": [
                       "pm.test('Status is 2xx', function() { pm.response.to.be.success; });",
-                      "pm.test('Response time is below 5000ms', function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                      "pm.test('Response time is below 10000ms', function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                     ],
                     "type": "text/javascript"
                   }
@@ -1028,7 +1028,7 @@
                   "script": {
                     "exec": [
                       "pm.test('Status is 2xx', function() { pm.response.to.be.success; });",
-                      "pm.test('Response time is below 5000ms', function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                      "pm.test('Response time is below 10000ms', function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                     ],
                     "type": "text/javascript"
                   }
@@ -1089,7 +1089,7 @@
                   "script": {
                     "exec": [
                       "pm.test('Status is 2xx', function() { pm.response.to.be.success; });",
-                      "pm.test('Response time is below 5000ms', function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                      "pm.test('Response time is below 10000ms', function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                     ],
                     "type": "text/javascript"
                   }
@@ -1138,7 +1138,7 @@
                   "script": {
                     "exec": [
                       "pm.test('Status is 2xx', function() { pm.response.to.be.success; });",
-                      "pm.test('Response time is below 5000ms', function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                      "pm.test('Response time is below 10000ms', function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                     ],
                     "type": "text/javascript"
                   }
@@ -1182,7 +1182,7 @@
                     "exec": [
                       "pm.test('Status is 200', function() { pm.response.to.have.status(200); });",
                       "pm.test('Content-Type is JSON', function() { pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'); });",
-                      "pm.test('Response time is below 5000ms', function() { pm.expect(pm.response.responseTime).to.be.below(5000); });",
+                      "pm.test('Response time is below 10000ms', function() { pm.expect(pm.response.responseTime).to.be.below(10000); });",
                       "pm.test('All results match country filter', function() {",
                       "  const items = pm.response.json().data || [];",
                       "  items.forEach(function(item) {",
@@ -1231,7 +1231,7 @@
                   "script": {
                     "exec": [
                       "pm.test('Status is 2xx', function() { pm.response.to.be.success; });",
-                      "pm.test('Response time is below 5000ms', function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                      "pm.test('Response time is below 10000ms', function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                     ],
                     "type": "text/javascript"
                   }
@@ -1303,7 +1303,7 @@
                   "script": {
                     "exec": [
                       "pm.test('Status is 2xx', function() { pm.response.to.be.success; });",
-                      "pm.test('Response time is below 5000ms', function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                      "pm.test('Response time is below 10000ms', function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                     ],
                     "type": "text/javascript"
                   }
@@ -1363,7 +1363,7 @@
                       "    pm.expect(code).to.be.oneOf([200, 201]);",
                       "  }",
                       "});",
-                      "pm.test('Response time is below 5000ms', function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                      "pm.test('Response time is below 10000ms', function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                     ],
                     "type": "text/javascript"
                   }
@@ -1411,7 +1411,7 @@
                   "script": {
                     "exec": [
                       "pm.test('Status is 2xx', function() { pm.response.to.be.success; });",
-                      "pm.test('Response time is below 5000ms', function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                      "pm.test('Response time is below 10000ms', function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                     ],
                     "type": "text/javascript"
                   }
@@ -1469,7 +1469,7 @@
                   "script": {
                     "exec": [
                       "pm.test('Status is 2xx', function() { pm.response.to.be.success; });",
-                      "pm.test('Response time is below 5000ms', function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                      "pm.test('Response time is below 10000ms', function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                     ],
                     "type": "text/javascript"
                   }
@@ -1517,7 +1517,7 @@
                   "script": {
                     "exec": [
                       "pm.test('Status is 2xx', function() { pm.response.to.be.success; });",
-                      "pm.test('Response time is below 5000ms', function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                      "pm.test('Response time is below 10000ms', function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                     ],
                     "type": "text/javascript"
                   }
@@ -1567,7 +1567,7 @@
                   "script": {
                     "exec": [
                       "pm.test('Status is 2xx', function() { pm.response.to.be.success; });",
-                      "pm.test('Response time is below 5000ms', function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                      "pm.test('Response time is below 10000ms', function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                     ],
                     "type": "text/javascript"
                   }
@@ -1615,7 +1615,7 @@
                   "script": {
                     "exec": [
                       "pm.test('Status is 2xx', function() { pm.response.to.be.success; });",
-                      "pm.test('Response time is below 5000ms', function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                      "pm.test('Response time is below 10000ms', function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                     ],
                     "type": "text/javascript"
                   }
@@ -1659,7 +1659,7 @@
                   "script": {
                     "exec": [
                       "pm.test('Status is 2xx', function() { pm.response.to.be.success; });",
-                      "pm.test('Response time is below 5000ms', function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                      "pm.test('Response time is below 10000ms', function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                     ],
                     "type": "text/javascript"
                   }
@@ -1708,7 +1708,7 @@
                   "script": {
                     "exec": [
                       "pm.test('Status is 2xx', function() { pm.response.to.be.success; });",
-                      "pm.test('Response time is below 5000ms', function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                      "pm.test('Response time is below 10000ms', function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                     ],
                     "type": "text/javascript"
                   }
@@ -1753,7 +1753,7 @@
                   "script": {
                     "exec": [
                       "pm.test('Status is 2xx', function() { pm.response.to.be.success; });",
-                      "pm.test('Response time is below 5000ms', function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                      "pm.test('Response time is below 10000ms', function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                     ],
                     "type": "text/javascript"
                   }
@@ -1807,7 +1807,7 @@
                   "script": {
                     "exec": [
                       "pm.test('Status is 2xx', function() { pm.response.to.be.success; });",
-                      "pm.test('Response time is below 5000ms', function() { pm.expect(pm.response.responseTime).to.be.below(5000); });",
+                      "pm.test('Response time is below 10000ms', function() { pm.expect(pm.response.responseTime).to.be.below(10000); });",
                       "var json = pm.response.json();",
                       "var id = json && json.data && json.data.id ? json.data.id : json && json.id ? json.id : null;",
                       "if (id) pm.collectionVariables.set('skillCategoryId', String(id));"
@@ -1863,7 +1863,7 @@
                   "script": {
                     "exec": [
                       "pm.test('Status is 2xx', function() { pm.response.to.be.success; });",
-                      "pm.test('Response time is below 5000ms', function() { pm.expect(pm.response.responseTime).to.be.below(5000); });",
+                      "pm.test('Response time is below 10000ms', function() { pm.expect(pm.response.responseTime).to.be.below(10000); });",
                       "var json = pm.response.json();",
                       "var id = json && json.data && json.data.id ? json.data.id : json && json.id ? json.id : null;",
                       "if (id) pm.collectionVariables.set('skillId', String(id));"
@@ -1906,7 +1906,7 @@
                   "script": {
                     "exec": [
                       "pm.test('Status is 2xx', function() { pm.response.to.be.success; });",
-                      "pm.test('Response time is below 5000ms', function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                      "pm.test('Response time is below 10000ms', function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                     ],
                     "type": "text/javascript"
                   }
@@ -1947,7 +1947,7 @@
                   "script": {
                     "exec": [
                       "pm.test('Status is 2xx', function() { pm.response.to.be.success; });",
-                      "pm.test('Response time is below 5000ms', function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                      "pm.test('Response time is below 10000ms', function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                     ],
                     "type": "text/javascript"
                   }

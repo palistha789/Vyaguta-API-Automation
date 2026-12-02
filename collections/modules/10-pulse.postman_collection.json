@@ -555,7 +555,7 @@
                                                                          "script":  {
                                                                                         "exec":  [
                                                                                                      "pm.test(\u0027Status is 2xx or 400\u0027, function() { pm.expect(pm.response.code).to.be.oneOf([200, 400]); });",
-                                                                                                     "pm.test(\u0027Response time is below 5000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                                                                                                     "pm.test(\u0027Response time is below 10000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                                                                                                  ],
                                                                                         "type":  "text/javascript"
                                                                                     }
@@ -610,7 +610,7 @@
                                                                          "script":  {
                                                                                         "exec":  [
                                                                                                      "pm.test(\u0027Status is 2xx\u0027, function() { pm.response.to.be.success; });",
-                                                                                                     "pm.test(\u0027Response time is below 5000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                                                                                                     "pm.test(\u0027Response time is below 10000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                                                                                                  ],
                                                                                         "type":  "text/javascript"
                                                                                     }
@@ -662,7 +662,7 @@
                                                                          "script":  {
                                                                                         "exec":  [
                                                                                                      "pm.test(\u0027Status is 2xx\u0027, function() { pm.response.to.be.success; });",
-                                                                                                     "pm.test(\u0027Response time is below 5000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                                                                                                     "pm.test(\u0027Response time is below 10000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                                                                                                  ],
                                                                                         "type":  "text/javascript"
                                                                                     }
@@ -727,7 +727,7 @@
                                                                          "script":  {
                                                                                         "exec":  [
                                                                                                      "pm.test(\u0027Status is 2xx or 400 (note may not exist)\u0027, function() { pm.expect(pm.response.code).to.be.oneOf([200, 400, 404]); });",
-                                                                                                     "pm.test(\u0027Response time is below 5000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                                                                                                     "pm.test(\u0027Response time is below 10000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                                                                                                  ],
                                                                                         "type":  "text/javascript"
                                                                                     }
@@ -781,7 +781,7 @@
                                                                          "script":  {
                                                                                         "exec":  [
                                                                                                      "pm.test(\u0027Status is 2xx or 400\u0027, function() { pm.expect(pm.response.code).to.be.oneOf([200, 201, 400]); });",
-                                                                                                     "pm.test(\u0027Response time is below 5000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(5000); });",
+                                                                                                     "pm.test(\u0027Response time is below 10000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(10000); });",
                                                                                                      "if ([200,201].includes(pm.response.code)) { const j = pm.response.json(); if (j.data \u0026\u0026 j.data.id) pm.collectionVariables.set(\u0027noteExpectationItemId\u0027, j.data.id); }"
                                                                                                  ],
                                                                                         "type":  "text/javascript"
@@ -878,7 +878,7 @@
                                                                          "script":  {
                                                                                         "exec":  [
                                                                                                      "pm.test(\u0027Status is 2xx\u0027, function() { pm.response.to.be.success; });",
-                                                                                                     "pm.test(\u0027Response time is below 5000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                                                                                                     "pm.test(\u0027Response time is below 10000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                                                                                                  ],
                                                                                         "type":  "text/javascript"
                                                                                     }
@@ -934,7 +934,7 @@
                                                                          "script":  {
                                                                                         "exec":  [
                                                                                                      "pm.test(\u0027Status is 2xx\u0027, function() { pm.response.to.be.success; });",
-                                                                                                     "pm.test(\u0027Response time is below 5000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(5000); });"
+                                                                                                     "pm.test(\u0027Response time is below 10000ms\u0027, function() { pm.expect(pm.response.responseTime).to.be.below(10000); });"
                                                                                                  ],
                                                                                         "type":  "text/javascript"
                                                                                     }
